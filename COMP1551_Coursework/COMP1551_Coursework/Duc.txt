@@ -1,0 +1,3 @@
+Teacher|Phong|123456|phong@gmail.com|Salary: 1 | Subjects: Geo, Liter
+Admin|Duc|345678|duc@gmail.com|Salary: 4000 | Job Type: Full-time | Hours: 40
+Student|Phong|123456|phong@gmail.com|Subjects: IT, Math, English

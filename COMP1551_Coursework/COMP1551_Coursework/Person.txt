@@ -1,0 +1,3 @@
+Student|Phong|123456|phong@gmail.com|Subjects: Math, English, History
+Teacher|Tin|234567|tin@gmail.com|Salary: 1000 | Subjects: Math, Englsih
+Admin|Duc|345678|duc@gmail.com|Salary: 2000 | Job Type: President | Hours: 8

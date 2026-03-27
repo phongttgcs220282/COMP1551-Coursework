@@ -1,0 +1,1 @@
+Teacher|Tin|234567|tin@gmail.com|Salary: 1000 | Subjects: Math, Englsih

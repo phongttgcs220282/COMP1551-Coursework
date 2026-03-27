@@ -1,0 +1,16 @@
+D:\project\COMP1551_Coursework\COMP1551_Coursework\bin\Debug\net10.0-windows\COMP1551_Coursework.exe
+D:\project\COMP1551_Coursework\COMP1551_Coursework\bin\Debug\net10.0-windows\COMP1551_Coursework.deps.json
+D:\project\COMP1551_Coursework\COMP1551_Coursework\bin\Debug\net10.0-windows\COMP1551_Coursework.runtimeconfig.json
+D:\project\COMP1551_Coursework\COMP1551_Coursework\bin\Debug\net10.0-windows\COMP1551_Coursework.dll
+D:\project\COMP1551_Coursework\COMP1551_Coursework\bin\Debug\net10.0-windows\COMP1551_Coursework.pdb
+D:\project\COMP1551_Coursework\COMP1551_Coursework\obj\Debug\net10.0-windows\COMP1551_Coursework.Form1.resources
+D:\project\COMP1551_Coursework\COMP1551_Coursework\obj\Debug\net10.0-windows\COMP1551_Coursework.csproj.GenerateResource.cache
+D:\project\COMP1551_Coursework\COMP1551_Coursework\obj\Debug\net10.0-windows\COMP1551_Coursework.GeneratedMSBuildEditorConfig.editorconfig
+D:\project\COMP1551_Coursework\COMP1551_Coursework\obj\Debug\net10.0-windows\COMP1551_Coursework.AssemblyInfoInputs.cache
+D:\project\COMP1551_Coursework\COMP1551_Coursework\obj\Debug\net10.0-windows\COMP1551_Coursework.AssemblyInfo.cs
+D:\project\COMP1551_Coursework\COMP1551_Coursework\obj\Debug\net10.0-windows\COMP1551_Coursework.csproj.CoreCompileInputs.cache
+D:\project\COMP1551_Coursework\COMP1551_Coursework\obj\Debug\net10.0-windows\COMP1551_Coursework.dll
+D:\project\COMP1551_Coursework\COMP1551_Coursework\obj\Debug\net10.0-windows\refint\COMP1551_Coursework.dll
+D:\project\COMP1551_Coursework\COMP1551_Coursework\obj\Debug\net10.0-windows\COMP1551_Coursework.pdb
+D:\project\COMP1551_Coursework\COMP1551_Coursework\obj\Debug\net10.0-windows\COMP1551_Coursework.genruntimeconfig.cache
+D:\project\COMP1551_Coursework\COMP1551_Coursework\obj\Debug\net10.0-windows\ref\COMP1551_Coursework.dll
